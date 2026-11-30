@@ -1,0 +1,15 @@
+{
+  "schema": "authoritative-collect-v1",
+  "generated": "2026-11-30",
+  "note": "counts match analyze_ab.collect(): unique (agent,task) pairs; sha256 covers reward+status+classification per pair",
+  "prov2-100x4": {
+    "agent_task_pairs": 296,
+    "tasks": 74,
+    "verdict_sha256": "62ddf501752a1fe49d9526a6f2684d138e759ad7f665b7341a7d72ff4272fc9c"
+  },
+  "prov2-40x4": {
+    "agent_task_pairs": 160,
+    "tasks": 40,
+    "verdict_sha256": "0a38cb1c4e0ca9eda9624ce865fa12801b4bead521181c9468bfc565d751faf6"
+  }
+}
