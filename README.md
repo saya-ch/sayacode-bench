@@ -48,6 +48,7 @@ Codex 组因适配缺陷**整组作废**；`task_count` 全 0，本批不能评�
 
 | 文档 | 内容 |
 |---|---|
+| **★[CONCLUSIONS：历史评测收敛结论](docs/CONCLUSIONS-20261123.md)** | **10-22 建仓～11-30 封存的总收尾**：四批评测起止、能说的五条结论、**不能说的十条禁令**、基建教训、数据位置与指纹、收尾动作。**先读这份再读其它。** |
 | **★[RESULTS-LEDGER](docs/RESULTS-LEDGER.md)** | **全部对外数字的唯一权威来源**：两批次分表 + prov2 批次（不入主表）、口径定义（planned/observed/partial）、配对比较、成本与机时、已知数据缺陷。**其他文档只引用，不复制数字。** |
 | **★[RESULT-PROV2-100X4](docs/RESULT-PROV2-100X4.md)** | **100 题 × 1 × 4（暂停在 74/100）**：三口径表 + **同题重跑翻转率实测 24%–29%** + 一个未解释的单向翻转成分 |
 | **★[RESULT-PROV2-4AGENTS-FINAL](docs/RESULT-PROV2-4AGENTS-FINAL.md)** | 40 题 × 1 × 4：三口径表、六对 McNemar、MDE、flaky；**旧版"sayacode 与 opencode 持平"已作废**（分母 29→34、75.9%→64.71%）|
